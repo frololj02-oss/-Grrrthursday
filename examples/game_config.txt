@@ -1,0 +1,19 @@
+(*
+Конфигурация баланса игрового мира
+*)
+(def maxLevel 0x64)
+(def startGold 0x1F4)
+
+{
+    worldName = [[Aethelgard]],
+    maxPlayers = 0x80,
+    playerDefaults = {
+        levelCap = $maxLevel$,
+        startingGold = $startGold$,
+        spawnZone = [[Silverwood]],
+    },
+    difficulty = {
+        enemyHealthHex = 0xC8,
+        lootMultiplier = 0x2,
+    },
+}
